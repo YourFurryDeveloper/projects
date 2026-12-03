@@ -86,10 +86,10 @@
                     const parser = new DOMParser();
                     const xmlDoc = parser.parseFromString(xmlString, 'application/xml');
 
-                    const projects = xmlDoc.getElementsByTagName('project');
+                    //const projects = xmlDoc.getElementsByTagName('project');
                     const parsedProjects = [];
 
-                    const project = projects[parseInt(pname)];
+                    const project = Array.from(xmlDoc.querySelectorAll("project")).find((project) => project.querySelector("urlname")?.textContent.trim() === pname);
                     const img = project.getElementsByTagName('img')[0].textContent;
                     const name = project.getElementsByTagName('name')[0].textContent;
                     const descshort = project.getElementsByTagName('descshort')[0].textContent;

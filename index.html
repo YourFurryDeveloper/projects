@@ -121,12 +121,13 @@
                         const project = projectNodes[i];
                         const img = project.getElementsByTagName('img')[0].textContent;
                         const name = project.getElementsByTagName('name')[0].textContent;
+                        const urlname = project.getElementsByTagName('urlname')[0].textContent;
                         const descshort = project.getElementsByTagName('descshort')[0].textContent;
                         const desc = project.getElementsByTagName('desc')[0].textContent;
                         const ghublink = project.getElementsByTagName('ghub')[0]?.textContent || '';
                         const sitelink = project.getElementsByTagName('site')[0]?.textContent || '';
 
-                        addProjectBtn([ name, img, i ]);
+                        addProjectBtn([ name, img, urlname ]);
                     }
                 }
             }

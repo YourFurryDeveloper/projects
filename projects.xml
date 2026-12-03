@@ -10,30 +10,6 @@
     </project>
 
     <project>
-        <img>img/projects/rpsai.png</img>
-        <name>RPS AI</name>
-        <urlname>rpsai</urlname>
-        <descshort>A very simple Rock, Paper, Scissors AI vs AI written in Python</descshort>
-        <desc>The code is super simple, since Rock Paper Scissors is basically just a comparison of numbers. Rock beats scissors, paper beats rock, and scissors beats paper. We can put this into a list:
-
-            ["rock", "paper", "scissors"]
-            
-            Then index the list, where rock is 0, paper is 1, and scissors is 2. Then have each AI pick a random one and compare them to see if one is bigger than the other, and determine the winner!</desc>
-        <ghub shown="yes">https://github.com/YourFurryDeveloper/Simple-RPS-AI</ghub>
-        <site shown="no">https://yourfurrydeveloper.github.io/FlowAnim/</site>
-    </project>
-
-    <project>
-        <img>img/projects/flow.png</img>
-        <name>Flow</name>
-        <urlname>flowanim</urlname>
-        <descshort>A cool little web animator</descshort>
-        <desc>Flow is a little animator that I made, and I'm pretty proud of it! It has the ability to add keyframes and other elements, and I'm gonna add exporting.</desc>
-        <ghub shown="yes">https://github.com/YourFurryDeveloper/FlowAnim</ghub>
-        <site shown="yes">https://yourfurrydeveloper.github.io/FlowAnim/</site>
-    </project>
-
-    <project>
         <img>img/projects/freevector.png</img>
         <name>FreeVector</name>
         <urlname>freevector</urlname>
@@ -56,16 +32,6 @@ lol</desc>
     </project>
 
     <project>
-        <img>img/projects/replwebz.png</img>
-        <name>ReplWebz</name>
-        <urlname>replwebz</urlname>
-        <descshort>A mock Internet</descshort>
-        <desc>I made this because I wanted my own little Internet to control and curate sites for. This obviously isn't by any means close to how the Internet works, since the way it works is it just serves static HTML files, but it's a cool example! :3</desc>
-        <ghub shown="no">https://github.com/YourFurryDeveloper/Discord-Login-CSS</ghub>
-        <site shown="yes">https://replwebz.puter.com/</site>
-    </project>
-
-    <project>
         <img>img/projects/oreo.png</img>
         <name>Oreo Generator</name>
         <urlname>orereo</urlname>
@@ -73,26 +39,6 @@ lol</desc>
         <desc>A couple of my friends and I were sitting together eating lunch, and we were talking about accents and how British people say things. This SOMEHOW spiraled into me saying "OREREREREREREO," which made my friend tell me that I should make an Oreo generator, so I whipped it up in 10 minutes, and the rest is history!</desc>
         <ghub shown="yes">https://github.com/YourFurryDeveloper/OREREO</ghub>
         <site shown="yes">https://orereo.puter.com/</site>
-    </project>
-
-    <project>
-        <img>img/projects/infinitelibrary.png</img>
-        <name>The Infinite Library</name>
-        <urlname>infinitelibrary</urlname>
-        <descshort>An odd-feeling liminal space</descshort>
-        <desc>I have recently kinda been obsessed with liminal spaces lately, so I decided to make The Infinite Library. I do still OBVIOUSLY know it's an already existing thing lol, but I'm VERY proud of this, because it is truly infinite. It generates a room every time you get close, but it is still a MASSIVE WIP.</desc>
-        <ghub shown="yes">https://github.com/YourFurryDeveloper/Infinite-Library/</ghub>
-        <site shown="yes">https://yourfurrydeveloper.github.io/Infinite-Library/</site>
-    </project>
-
-    <project>
-        <img>img/projects/tubermash.png</img>
-        <name>TuberMash</name>
-        <urlname>tubermash</urlname>
-        <descshort>Like FaceMash, but with YouTubers!</descshort>
-        <desc>I LOVE The Social Network, so I decided to create FaceMash, but with YouTubers. TuberMash does not require any connection to YouTube API, since you run the Python script to get the channels and their PFPs! I'm SUPER proud of this, and it's pretty cool! :3</desc>
-        <ghub shown="yes">https://github.com/YourFurryDeveloper/TuberMash</ghub>
-        <site shown="yes">https://tubermash.puter.com</site>
     </project>
 
     <project>
